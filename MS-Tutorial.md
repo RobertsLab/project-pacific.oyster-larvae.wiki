@@ -21,7 +21,7 @@ Mass Spec Tutorial for the Roberts Lab
 3. Analytical pipelines are straightforward, but can be tedious given problems with Skyline’s automated peak picking.
 
 # Pipeline for creating SRM assays 
-**Details for C and D can be found in [this Gdrive slideshow](https://drive.google.com/open?id=0B34PXFyBBnDEVFJqZVlpQ2JnMTg) or [as a PDF](https://github.com/RobertsLab/project-pacific.oyster-larvae/blob/master/Skyline-example-files-ETS.sky/slides01.pdf)**     
+**Details for _Run Pecan_ and _Develop instrument method in Skyline_ can be found in [this Gdrive slideshow](https://drive.google.com/open?id=0B34PXFyBBnDEVFJqZVlpQ2JnMTg) or [as a PDF](https://github.com/RobertsLab/project-pacific.oyster-larvae/blob/master/Skyline-example-files-ETS.sky/slides01.pdf)**     
    1. Select proteins/peptides of interest
       1. This can be based on previous experimental data, literature reviews, or interest in specific pathways.
    1. Choose a library for instrument method development

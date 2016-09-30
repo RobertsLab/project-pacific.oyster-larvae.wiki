@@ -20,7 +20,8 @@ Mass Spec Tutorial for the Roberts Lab
 2. Analysis is executed on a triple quadrupole instrument. The MS is programmed to monitor specific peptide fragments, or transitions, that are diagnostic of a peptide or protein of interest. In a given chromatography gradient for a sample, the instrument will dwell on a peptide transition for the amount of time it has divided by the number of transitions in the method. Thus, fewer transitions results in higher resolution peptide measurements.
 3. Analytical pipelines are straightforward, but can be tedious given problems with Skyline’s automated peak picking.
 
-# Pipeline for creating SRM assays (details for C and D can be found in this document)
+# Pipeline for creating SRM assays 
+**Details for C and D can be found in [this document](https://drive.google.com/open?id=0B34PXFyBBnDEVFJqZVlpQ2JnMTg)**
    1. Select proteins/peptides of interest
       1. This can be based on previous experimental data, literature reviews, or interest in specific pathways.
    1. Choose a library for instrument method development
@@ -39,3 +40,10 @@ Mass Spec Tutorial for the Roberts Lab
       3. SRM assays can measure peptides down to the attomolar concentration. Accurate quantities of peptides can be achieved by spiking in a known amount of synthetic peptide into each sample (these peptides are very expensive).
    1. Analyze SRM data in Skyline
       1. SRM data can be imported into Skyline for peak area quantification.
+
+
+---
+more
+
+- [Skyline targeted method development](https://skyline.gs.washington.edu/labkey/wiki/home/software/Skyline/page.view?name=tutorial_method_edit)
+- [Pecan](https://www.evernote.com/shard/s347/sh/edcb06ab-d008-418f-b28f-52f6614f1c39/2984ab55f427fcfe)

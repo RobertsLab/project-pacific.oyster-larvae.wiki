@@ -55,7 +55,7 @@ On the last day of the experiment, I also collected samples from every size clas
 *For every row we have collected the following*:
 - duplicate oyster seed samples flash frozen and stored at -80C in Roberts Lab
 - oyster seed samples preserved in 70% etOH for morphology
-- a 0.22um filter for microbiome study (no filter for Day 1)
+- a 0.22um filter for microbiome study (Day 1 has 2 filters: 23C and 29C both before larvae were introduced)
 - oyster seed samples preserved in formalin for Dr. Ralph Elston histological analyses (parasites, bacteria, etc.)
 
 | Day 	| Date      	| Silo #           	| Treatment 	|

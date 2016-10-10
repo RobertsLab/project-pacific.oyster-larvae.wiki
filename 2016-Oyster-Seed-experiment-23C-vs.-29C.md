@@ -1,10 +1,52 @@
-This experiment was conducted by @Ellior2 at the Taylor Shellfish Hatchery in Quilcene, WA. We are testing for differences in the proteome between oysters grown at 23C and 29C. Additionally, we will be assessing differences in growth rates, survival, microbiome, morphology, and histology. Unlike the 2015 experiment, the oysters stayed in their respective treatments for the length of the experiment.
- 
+This experiment was conducted at the Taylor Shellfish Hatchery in Quilcene, WA. The goal of this experiment was to identify causes of oyster seed mortality. Given that we know mortality occurs at 23C and not 29C- a comparison of protein expression between cohorts was carried out along with assessment of seed morphology, ciliate presence, and microbial diversity. 
+
 **Notebook(s)**: Coming soon!
 
 **Sample collection date(s) and personnel**: 7/8/16 to 7/25/16. Experiment conducted by @Ellior2
 
-**Sample(s)**: It is important to note our temperature control for 23C failed on 7/21 at 4PM and gradually became 16-18C for the rest of the experiment. 
+**Background**
+
+In past years at the Taylor Shellfish Hatchery, we have experienced high mortality of Pacific oyster seed grown at 23C by Day 10-14 post-set. Oyster larvae grow best at 23C so it is not well understood why this is an intolerable temperature for young seed. We often see a bacterial infestation and invasive ciliates that embed themselves inside the mantle cavity during these mass mortality events shortly after settlement. This creates a substantial bottleneck in oyster seed production as it takes over a month and considerable resources to get the oysters to this post-settlement stage. Only recently in August 2015 have we seen exceptional growth and survival when we tried setting oysters at 29C. Preliminary research suggests the invasive ciliates that are present in the dying oysters cultured at 23C are not found in oysters cultured at 29C. However, we still do not know the underlying reason for the mass mortality of oysters grown at 23C. Do these invasive ciliates thrive best at 23C thereby making the newly set oyster seed susceptible during this energy-taxing metamorphosis? Or are these newly set oysters unable to survive at 23C due to other reasons, and the invasive ciliates are only opportunistic by feeding on already dying seed? Perhaps we can begin to answer these questions by using proteomics to understand what is physiologically happening during these critical life stages.
+
+
+**Protocol**
+
+Started with 8 million competent triploid oyster larvae (holding on a 250um screen).
+
+Eight 18” diameter 180um silos - 80ml of microculch (graded between screen sizes 180um and 315um) 
+
+Each silo was placed in a 200L conical and fitted with a standpipe to keep the water approximately 6” above the level of the seed. One million larvae (20.0 g of 250’s) was set in each of the silos. Conicals 1-4 were supplied with 23C seawater and Conicals 7-10 with 29C throughout the length of the experiment. Unlike the 2015 experiment, the oysters stayed in their respective treatments for the length of the experiment. All seawater was pumped in from Dabob Bay and treated with sodium carbonate to reach a pH set point of 8.4. All seed received the same mixed high-density microalgae diet produced by our in-house algae bag system. Species include dinoflagellates: Isochrysis spp., Pavlova spp., Nannochloropsis spp., Rhodomonas spp., and Tetraselmis spp. Effluent algal densities were targeted at 100K cells/ml. Incoming seawater flow rates were 0.8gpm and were downwelling in each silo by a spray nozzle for the whole experiment. All seed were rinsed with freshwater daily.
+
+**Sampling Description**   
+
+Sample Identification key: 
+MMDDYY.Temperature.ConicalDuplicate
+For example: 063016.23C.1A
+
+Day 1 (7/8/16): Before putting larvae into the system today we took larvae samples for proteomics, histology, and microscopy following protocols outlined below. We also took water samples from 23C and 29C before larvae were introduced into the system.
+
+Day 3, 5, 7, 9, 11, 13, 15, 17:
+1)	Collected water samples (3.5L) for each conical for microbiome studies by dropping the standpipe and collecting the effluent water.
+2)	Remove silo from conical and rinse gently with freshwater shower nozzle. Use a clean towel to dry the bottom of the silo. Once the oysters are dry, use a metal spatula to scoop out oysters for proteomics, histology (bacteria / ciliates), and microscopy (larval development) sampling.
+3)	Repeat step 2 for the each of the other silos.
+
+Day 6: We screened all of the seed to estimate settlement rates and discard any unset larvae and unused microculch. We estimated quantities of seed within given size ranges. After screening, we will put back all seed holding on a 450 micron screen into each respective silo. Quantities of seed within each silo will vary.
+
+Day 18: We will get a final count of oyster seed in each silo on the last day of the experiment. At this time we will also be assessing survival
+
+**Water samples for Microbiomes**
+Turn off incoming seawater to conical and remove silo to collect the remaining seawater left in the conical for this analyses. Water (at least 1 L and up to 10, which would take a long time to filter) should be filtered through 2 filters: a GFF with 0.5 pore size to remove larger particulates, followed by a 0.2 to retain the bacteria. Once water is filtered through, rinse 0.2 filter with 25% cold TCA. Then fold filter paper in half (microbes on the inside!) and store in a small ziploc bag at -80 (we have a bunch of these bags).
+
+**Oyster samples for proteomics**
+Scoop 250ul of dry larvae or seed into labeled cryotube (duplicate- labeled A and B). Flash freeze in liquid nitrogen and store in -80C freezer. Samples will be transported to University of Washington with dry ice following the experiment.
+
+**Oyster samples for histology**
+Scoop 500ul of dry larvae or seed into a 19ml falcon polystyrene round-bottom tube with 4.5ml of seawater and 0.5ml of formaldehyde solution (37%). Store samples upright at room temperature. These samples will be sent to Dr. Ralph Elston of Aquatechnics for histological analyses (ciliates, bacteria, and digestive gland quality).
+
+**Oyster samples for microscopy**
+Remove ~100 larvae for fixation for each sampling event.  Rinse oysters using 1mL or less of seawater into a tube. Add 1 mL 7.5% MgCL2 in ultrapure water and let sit for 15 minutes so oysters relax. Oysters will settle to bottom of tube. Pipette off liquid and replace with 1 mL of 4% paraformaldehyde in filtered seawater. Let sit in PFA overnight. After overnight incubation, rinse 2 times with 1xPBS; let tubes stand 15 minutes between each wash. Then was in increasing concentrations of ethanol: 30, 50, and 70%, again letting stand 15 minutes between each.  Store larvae in 70% ethanol. These oysters will be used to determine developmental stages.
+
+**Sample(s)**: It is important to note our temperature control for 29C failed on 7/21 at 4PM and gradually became 16-18C for the rest of the experiment. 
 
 *For every row we have collected the following*:
 - duplicate oyster seed samples flash frozen and stored at -80C in Roberts Lab

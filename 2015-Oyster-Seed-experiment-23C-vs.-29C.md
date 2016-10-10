@@ -1,12 +1,157 @@
-This experiment was conducted by @Ellior2 at the Taylor Shellfish Hatchery in Quilcene, WA. We are testing for differences in the proteome between oysters grown at 23C and 29C. Additionally we collected samples for Dr. Ralph Elston with Aquatechnics for histological analyses to complement this proteomic study.
+This experiment was conducted by @Ellior2 at the Taylor Shellfish Hatchery in Quilcene, WA. In previous studies, we have seen increased growth and survival of oyster seed grown at 29C during settlement and post-settlement stages as opposed to 23C. Therefore the goal of this experiment was to determine at when we could transfer the seed back to 23C and still see the same high survival as oyster seed grown at 29C throughout the whole experiment. Growing oysters at 29C for any great length of time is not only energetically expensive but could ultimately become stressful as oysters continue to metabolize at an abnormally high rate. We collected samples to determine differences in the proteome between oysters under these different temperature regimes. Additionally we collected samples for Dr. Ralph Elston with Aquatechnics for histological analyses to complement this proteomic study.
 
 **Notebook(s)**: Coming soon!
 
 **Sample collection date(s) and personnel**: 9/6/15 to 9/20/15. Experiment conducted by @Ellior2
 
-Per @sr320:
+On 9/6/15, we harvested 10 million competent diploid oyster larvae from the production department at Taylor Shellfish and divided among 9-18" diameter silos (1.1 million larvae in each). We used the following conversion to estimate the number of larvae: 18 grams=1 Million larvae (larvae holding on a screen size of 236 um). Eight silos were set in 29C conditions and one silo was set in 23C. Both control silos #8 and #9 were sampled daily throughout the experiment. Silos which were transferred (#1-#6) were sampled immediately before the transfer and every subsequent day after the transfer. Because this was more of an exploratory type of experiment we did not have replicates. Spray nozzles delivered incoming seawater at a flow rate of 1gpm in a downwelling system.  Microalgae produced in house was delivered with the incoming seawater at a density of 100-150K cells/ml. Microculch graded from 180-315um was used for the settlement stage (Day 0-5). On Day 5, we screened each silo separately to assess survival to settlement. Additionally we removed any leftover culch and unset larvae (anything not catching on a 315um screen). Finally on the last day of the experiment (Day 14) we screened again to assess growth and survival for each silo. 
 
-To clarify, we sampled the control silos of 23C and 29C everyday from Day 5-Day 14 post-set. We also sampled each of the other silos immediately before a transfer and every subsequent day after the transfer.
+Experimental Design: Temperatures for each silo by day
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg .tg-qupy{font-weight:bold;background-color:#ffccc9}
+.tg .tg-xy75{font-weight:bold;background-color:#ffccc9;vertical-align:top}
+.tg .tg-e3zv{font-weight:bold}
+.tg .tg-yw4l{vertical-align:top}
+.tg .tg-9hbo{font-weight:bold;vertical-align:top}
+</style>
+<table class="tg" style="undefined;table-layout: fixed; width: 1034px">
+<colgroup>
+<col style="width: 64px">
+<col style="width: 97px">
+<col style="width: 118px">
+<col style="width: 105px">
+<col style="width: 107px">
+<col style="width: 113px">
+<col style="width: 106px">
+<col style="width: 106px">
+<col style="width: 109px">
+<col style="width: 109px">
+</colgroup>
+  <tr>
+    <th class="tg-031e"><br></th>
+    <th class="tg-031e">Identification</th>
+    <th class="tg-031e">Pre-screen (Day 0-4)</th>
+    <th class="tg-031e">Screening day (Day 5)</th>
+    <th class="tg-031e">Post-Screening (Day 6)</th>
+    <th class="tg-yw4l">Post-Screening<br>(Day 7)</th>
+    <th class="tg-yw4l">Post-screening (Day 8)</th>
+    <th class="tg-yw4l">Post-screening (Day 9)</th>
+    <th class="tg-yw4l">Post-screening (Day 10)</th>
+    <th class="tg-yw4l">Post-screening (Day 11)</th>
+  </tr>
+  <tr>
+    <td class="tg-031e"> Silo #</td>
+    <td class="tg-031e"> Date</td>
+    <td class="tg-031e">9/6/15-9/10/15</td>
+    <td class="tg-031e">9/11/2015</td>
+    <td class="tg-031e">9/12/2015</td>
+    <td class="tg-yw4l">9/13/2015</td>
+    <td class="tg-yw4l">9/14/2015</td>
+    <td class="tg-yw4l">9/15/2015</td>
+    <td class="tg-yw4l">9/16/2015</td>
+    <td class="tg-yw4l">9/17/2015</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">1</td>
+    <td class="tg-031e">Day 5 transfer</td>
+    <td class="tg-031e">29</td>
+    <td class="tg-qupy">23</td>
+    <td class="tg-e3zv">23</td>
+    <td class="tg-9hbo">23</td>
+    <td class="tg-9hbo">23</td>
+    <td class="tg-9hbo">23</td>
+    <td class="tg-9hbo">23</td>
+    <td class="tg-9hbo">23</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">2</td>
+    <td class="tg-yw4l">Day 6 transfer</td>
+    <td class="tg-yw4l">29</td>
+    <td class="tg-yw4l">29</td>
+    <td class="tg-xy75">23</td>
+    <td class="tg-9hbo">23</td>
+    <td class="tg-9hbo">23</td>
+    <td class="tg-9hbo">23</td>
+    <td class="tg-9hbo">23</td>
+    <td class="tg-9hbo">23</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">3</td>
+    <td class="tg-yw4l">Day 7 transfer</td>
+    <td class="tg-yw4l">29</td>
+    <td class="tg-yw4l">29</td>
+    <td class="tg-yw4l">29</td>
+    <td class="tg-xy75">23</td>
+    <td class="tg-9hbo">23</td>
+    <td class="tg-9hbo">23</td>
+    <td class="tg-9hbo">23</td>
+    <td class="tg-9hbo">23</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">4</td>
+    <td class="tg-yw4l">Day 8 transfer</td>
+    <td class="tg-yw4l">29</td>
+    <td class="tg-yw4l">29</td>
+    <td class="tg-yw4l">29</td>
+    <td class="tg-yw4l">29</td>
+    <td class="tg-xy75">23</td>
+    <td class="tg-9hbo">23</td>
+    <td class="tg-9hbo">23</td>
+    <td class="tg-9hbo">23</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">5</td>
+    <td class="tg-yw4l">Day 9 transfer</td>
+    <td class="tg-yw4l">29</td>
+    <td class="tg-yw4l">29</td>
+    <td class="tg-yw4l">29</td>
+    <td class="tg-yw4l">29</td>
+    <td class="tg-yw4l">29</td>
+    <td class="tg-xy75">23</td>
+    <td class="tg-9hbo">23</td>
+    <td class="tg-9hbo">23</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">6</td>
+    <td class="tg-yw4l">Day 10 transfer</td>
+    <td class="tg-yw4l">29</td>
+    <td class="tg-yw4l">29</td>
+    <td class="tg-yw4l">29</td>
+    <td class="tg-yw4l">29</td>
+    <td class="tg-yw4l">29</td>
+    <td class="tg-yw4l">29</td>
+    <td class="tg-xy75">23</td>
+    <td class="tg-9hbo">23</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">8</td>
+    <td class="tg-yw4l">29C control</td>
+    <td class="tg-9hbo">29</td>
+    <td class="tg-9hbo">29</td>
+    <td class="tg-9hbo">29</td>
+    <td class="tg-9hbo">29</td>
+    <td class="tg-9hbo">29</td>
+    <td class="tg-9hbo">29</td>
+    <td class="tg-9hbo">29</td>
+    <td class="tg-9hbo">29</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">9</td>
+    <td class="tg-yw4l">23C control</td>
+    <td class="tg-9hbo">16-23</td>
+    <td class="tg-9hbo">23</td>
+    <td class="tg-9hbo">23</td>
+    <td class="tg-9hbo">23</td>
+    <td class="tg-9hbo">23</td>
+    <td class="tg-9hbo">23</td>
+    <td class="tg-9hbo">23</td>
+    <td class="tg-9hbo">23</td>
+  </tr>
+</table>
+
 
 
 

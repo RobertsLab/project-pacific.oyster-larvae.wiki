@@ -30,23 +30,27 @@ Day 3, 5, 7, 9, 11, 13, 15, 17:
 2)	Remove silo from conical and rinse gently with freshwater shower nozzle. Use a clean towel to dry the bottom of the silo. Once the oysters are dry, use a metal spatula to scoop out oysters for proteomics, histology (bacteria / ciliates), and microscopy (larval development) sampling.
 3)	Repeat steps 1&2 for the each of the other silos.
 
-Day 6: We screened all of the seed to estimate settlement rates and discard any unset larvae and unused microculch. We estimated quantities of seed within given size ranges. After screening, we will put back all seed holding on a 450 micron screen into each respective silo. Quantities of seed within each silo will vary.
+Day 6: We screened all of the seed to estimate settlement rates and discard any unset larvae and unused microculch. We estimated quantities of seed within given size ranges. After screening, we put back all seed holding on a 450 micron screen into each respective silo. Quantities of seed within each silo varied.
 
-Day 18: We will get a final count of oyster seed in each silo on the last day of the experiment. At this time we will also be assessing survival
+Day 18: We got a final count of oyster seed in each silo on the last day of the experiment. We collected samples from each size class within each silo to preserve and assess survival at a later date.
+
+#Sampling Methods
 
 **Water samples for Microbiomes**
-Turn off incoming seawater to conical and remove silo to collect the remaining seawater left in the conical for this analyses. Water (at least 1 L and up to 10, which would take a long time to filter) should be filtered through 2 filters: a GFF with 0.5 pore size to remove larger particulates, followed by a 0.2 to retain the bacteria. Once water is filtered through, rinse 0.2 filter with 25% cold TCA. Then fold filter paper in half (microbes on the inside!) and store in a small ziploc bag at -80 (we have a bunch of these bags).
+To collect the water samples, we dropped the standpide to the conical and collected the effluent seawater in a carboy. It is important to note that we did this step before agitating the silo in anyway as to prevent suspending too much particulate matter. On the first day, we ended up filtering one 6L sample of 23C and one 6L sample of 29C (without larvae in the system). We used a 0.5um GFF filter to screen off bigger particulates and then used the 0.22um to retain bacteria. On Day 3, we realized this volume would take too much time to filter because we now needed to filter water samples from each of the eight conicals. On Day 3 we reduced the volume to 3.5L per sample for the rest of the experiment. We also changed the top filter to either a 0.7 or 0.8 um filter, depending on what was available at the time (documented on each sample). Once the water was filtered through the 0.22um, we rinsed 0.2 filter with 1ml of 25% cold TCA. We then folded the filter paper in half (microbes on the inside!) and stored in a small ziploc bag at -80. Samples were transferred to Steven's -80C freezer on 9/21/16 with dry ice.
 
 **Oyster samples for proteomics**
-Scoop 250ul of dry larvae or seed into labeled cryotube (duplicate- labeled A and B). Flash freeze in liquid nitrogen and store in -80C freezer. Samples will be transported to University of Washington with dry ice following the experiment.
+Scooped 250ul of dry larvae or seed into labeled cryotube (duplicate- labeled A and B). Flash froze in liquid nitrogen and stored in -80C freezer. Samples were transferred to Steven's -80C freezer on 9/21/16 with dry ice.
 
 **Oyster samples for histology**
-Scoop 500ul of dry larvae or seed into a 19ml falcon polystyrene round-bottom tube with 4.5ml of seawater and 0.5ml of formaldehyde solution (37%). Store samples upright at room temperature. These samples will be sent to Dr. Ralph Elston of Aquatechnics for histological analyses (ciliates, bacteria, and digestive gland quality).
+Scooped 500ul of dry larvae or seed into a 19ml falcon polystyrene round-bottom tube with 4.5ml of seawater and 0.5ml of formaldehyde solution (37%). Stored samples upright at room temperature. These samples will be sent to Dr. Ralph Elston of Aquatechnics for histological analyses (ciliates, bacteria, and digestive gland quality).
 
 **Oyster samples for microscopy**
-Remove ~100 larvae for fixation for each sampling event.  Rinse oysters using 1mL or less of seawater into a tube. Add 1 mL 7.5% MgCL2 in ultrapure water and let sit for 15 minutes so oysters relax. Oysters will settle to bottom of tube. Pipette off liquid and replace with 1 mL of 4% paraformaldehyde in filtered seawater. Let sit in PFA overnight. After overnight incubation, rinse 2 times with 1xPBS; let tubes stand 15 minutes between each wash. Then was in increasing concentrations of ethanol: 30, 50, and 70%, again letting stand 15 minutes between each.  Store larvae in 70% ethanol. These oysters will be used to determine developmental stages.
+Removed ~100 larvae for fixation for each sampling event.  Rinsed oysters using 1mL or less of seawater into a tube. Added 1 mL 7.5% MgCL2 in ultrapure water and let sit for 15 minutes so oysters relax. Oysters settled to bottom of tube. Pipetted off liquid and replaced with 1 mL of 4% paraformaldehyde in filtered seawater. Let sit in PFA overnight. After overnight incubation, rinsed 2 times with 1xPBS; let tubes stand 15 minutes between each wash. Then washed in increasing concentrations of ethanol: 30, 50, and 70%, again letting stand 15 minutes between each.  Store larvae in 70% ethanol. These oysters will be used to determine developmental stages.
 
-**Sample(s)**: It is important to note our temperature control for 29C failed on 7/21 at 4PM and gradually became 16-18C for the rest of the experiment. 
+On the last day of the experiment, I also collected samples from every size class within each replicate to assess survival at a later date. I preserved the samples for microscopy using the methods described above.
+
+**Sample(s)**: It is important to note our temperature control for 29C failed on 7/21 at 4PM and gradually became 16-18C overnight and remained at this temp for the rest of the experiment. 
 
 *For every row we have collected the following*:
 - duplicate oyster seed samples flash frozen and stored at -80C in Roberts Lab

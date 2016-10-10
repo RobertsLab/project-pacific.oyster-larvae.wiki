@@ -27,8 +27,8 @@ Day 1 (7/8/16): Before putting larvae into the system today we took larvae sampl
 
 Day 3, 5, 7, 9, 11, 13, 15, 17:
 1)	Collected water samples (3.5L) for each conical for microbiome studies by dropping the standpipe and collecting the effluent water.
-2)	Remove silo from conical and rinse gently with freshwater shower nozzle. Use a clean towel to dry the bottom of the silo. Once the oysters are dry, use a metal spatula to scoop out oysters for proteomics, histology (bacteria / ciliates), and microscopy (larval development) sampling.
-3)	Repeat steps 1&2 for the each of the other silos.
+2)	Removed silo from conical and rinsed gently with freshwater shower nozzle. Used a clean paper towel to dry the bottom of the silo. Once the oysters were dry, I used a metal spatula to scoop out oysters for proteomics, histology (bacteria / ciliates), and microscopy (larval development) sampling.
+3)	Repeated steps 1&2 for the each of the other silos.
 
 Day 6: We screened all of the seed to estimate settlement rates and discard any unset larvae and unused microculch. We estimated quantities of seed within given size ranges. After screening, we put back all seed holding on a 450 micron screen into each respective silo. Quantities of seed within each silo varied.
 

@@ -1,6 +1,6 @@
 This experiment was conducted at the Taylor Shellfish Hatchery in Quilcene, WA. The goal of this experiment was to identify causes of oyster seed mortality. Given that we know mortality occurs at 23C and not 29C- a comparison of protein expression between cohorts was carried out along with assessment of seed morphology, ciliate presence, and microbial diversity. 
 
-**Notebook(s)**: Coming soon!
+**Notebook(s)**: [GitHub.io](https://ellior2.github.io/)
 
 **Sample collection date(s) and personnel**: 7/8/16 to 7/25/16. Experiment conducted by @Ellior2
 
@@ -15,7 +15,7 @@ Started with 8 million competent triploid oyster larvae (holding on a 250um scre
 
 Eight 18” diameter 180um silos - 80ml of microculch (graded between screen sizes 180um and 315um) 
 
-Each silo was placed in a 200L conical and fitted with a standpipe to keep the water approximately 6” above the level of the seed. One million larvae (20.0 g of 250’s) was set in each of the silos. Conicals 1-4 were supplied with 23C seawater and Conicals 7-10 with 29C throughout the length of the experiment. Unlike the 2015 experiment, the oysters stayed in their respective treatments for the length of the experiment. All seawater was pumped in from Dabob Bay and treated with sodium carbonate to reach a pH set point of 8.4. All seed received the same mixed high-density microalgae diet produced by our in-house algae bag system. Species include dinoflagellates: Isochrysis spp., Pavlova spp., Nannochloropsis spp., Rhodomonas spp., and Tetraselmis spp. Effluent algal densities were targeted at 100K cells/ml. Incoming seawater flow rates were 0.8gpm and were downwelling in each silo by a spray nozzle for the whole experiment. All seed were rinsed with freshwater daily.
+Each silo was placed in a 200L conical and fitted with a standpipe to keep the water approximately 6” above the level of the seed. One million larvae (20.0 g of 250’s) was set in each of the silos. Conicals 1-4 were supplied with 23C seawater and Conicals 7-10 with 29C throughout the length of the experiment. Unlike the 2015 experiment, the oysters stayed in their respective treatments for the length of the experiment. All seawater was pumped in from Dabob Bay, filtered through 25um, 10um, and 5um filter bags, and treated with sodium carbonate to reach a pH set point of 8.4. All seed received the same mixed high-density microalgae diet produced by our in-house algae bag system. Species include dinoflagellates: Isochrysis spp., Pavlova spp., Nannochloropsis spp., Rhodomonas spp., and Tetraselmis spp. Effluent algal densities were targeted at 100K cells/ml. Incoming seawater flow rates were 0.8gpm and were downwelling in each silo by a spray nozzle for the whole experiment. All seed were rinsed with freshwater daily.
 
 **Sampling Description**   
 
@@ -34,7 +34,7 @@ Day 6: We screened all of the seed to estimate settlement rates and discard any 
 
 Day 18: We got a final count of oyster seed in each silo on the last day of the experiment. We collected samples from each size class within each silo to preserve and assess survival at a later date.
 
-#Sampling Methods
+## Sampling Methods
 
 **Water samples for Microbiomes**
 To collect the water samples, we dropped the standpide to the conical and collected the effluent seawater in a carboy. It is important to note that we did this step before agitating the silo in anyway as to prevent suspending too much particulate matter. On the first day, we ended up filtering one 6L sample of 23C and one 6L sample of 29C (without larvae in the system). We used a 0.5um GFF filter to screen off bigger particulates and then used the 0.22um to retain bacteria. On Day 3, we realized this volume would take too much time to filter because we now needed to filter water samples from each of the eight conicals. On Day 3 we reduced the volume to 3.5L per sample for the rest of the experiment. We also changed the top filter to either a 0.7 or 0.8 um filter, depending on what was available at the time (documented on each sample). Once the water was filtered through the 0.22um, we rinsed 0.2 filter with 1ml of 25% cold TCA. We then folded the filter paper in half (microbes on the inside!) and stored in a small ziploc bag at -80. Samples were transferred to Steven's -80C freezer on 9/21/16 with dry ice.

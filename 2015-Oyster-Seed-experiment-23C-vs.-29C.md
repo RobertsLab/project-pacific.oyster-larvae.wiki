@@ -19,7 +19,7 @@ Scooped 1ml of dry larvae or seed into a 19ml falcon polystyrene round-bottom tu
 
 
 
-Experimental Design: Temperatures for each silo by day
+## Experimental Design: Temperatures for each silo by day
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
 .tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
@@ -168,7 +168,7 @@ Experimental Design: Temperatures for each silo by day
 
 
 
-**Sample(s)**:
+**Samples**:
 Here is entire list of samples collected. So far we have isolated the peptides and run MS/MS scan on 1,2,13,and 14.
 
 | Number 	| Date      	| Contents                                       	|

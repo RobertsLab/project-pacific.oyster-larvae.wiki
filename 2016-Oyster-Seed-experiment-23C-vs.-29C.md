@@ -125,3 +125,13 @@ On the last day of the experiment, I also collected samples from every size clas
 | 63       | 17  | 7/24/2016 | 8                | 29C       |
 | 64       | 17  | 7/24/2016 | 9                | 29C       |
 | 65       | 17  | 7/24/2016 | 10               | 29C       |
+
+---
+9/1//16
+
+We have decided to a preliminary analysis on 3 separate silos- 2, 3, and 9 throughout the length of the experiment.
+Silos 2 and 3 were from the 29C treatment; Silo 2 had 2% survival and Silo 3 had 10% survival. Silo 9 was from the 23C treatment and had 10% survival. Therefore we are interested to see differences in protein expression between these three groups. Therefore we ran the following 22 samples:
+
+1, 3, 4, 8, 11, 12, 16, 19, 20, 24, 27, 28, 32, 35, 36, 40, 43, 44, 48, 51, 52, 56
+
+See [#338](https://github.com/sr320/LabDocs/issues/338)

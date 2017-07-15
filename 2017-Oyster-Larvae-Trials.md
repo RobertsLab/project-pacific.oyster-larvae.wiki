@@ -25,17 +25,44 @@ __Duck Room:__
 Conicals 1 and 2: Production room water   
 Conicals 6 and 7: Duck room water (control)   
 
-Timeline:
+### Timeline:
 
 6/27/17 Production spawn of PT22. 50 million eggs were put into each of the 14 conicals with a 28um banjo and water flow rate of 0.2gpm.
 
 6/28/17 Larvae were fed up to 50,000 cells/ml incoming in the morning.
 
-6/29/17 D-hinge count. I used the lowest D-hinge count to determine how many larvae to put back in each conical. In this case the conical with the lowest hatching rate was New Greenhouse- Production water Conical 2 with 23,255,000 larvae. Thus I put 23,255,000 larvae back from each of the conicals regardless of hatching rate. This was to avoid any density related factor that may arise during larval rearing period.
+6/29/17 Dropped conicals and sampled for proteomics then did a D-hinge count to estimate hatching rate using coulter counter. I used the lowest D-hinge count to determine how many larvae to put back in each conical. In this case the conical with the lowest hatching rate was New Greenhouse- Production water Conical 2 with 23,255,000 larvae. Thus I put 23,255,000 larvae back from each of the conicals regardless of hatching rate. This was to avoid any density related factors that may arise during larval rearing period.
 
+[D-hinge counts](https://raw.githubusercontent.com/Ellior2/Ellior2.github.io/master/images/2017dhingecounts.JPG)
 ![dhinge](https://raw.githubusercontent.com/Ellior2/Ellior2.github.io/master/images/2017dhingecounts.JPG)
 
+6/30/17 Moved conicals 41 and 42 to 28C.
 
+7/1/17 Microbiome sampling, dropped conicals, proteomic sampling
+
+7/02/17 Measurements 
+
+7/03/17 Dropped conicals, proteomics 
+
+7/04/17 Microbiome sampling, measurements 
+
+7/05/17 Screening day, proteomics, histology, PAXgene
+
+7/06/17 Microbiome sampling, measurements 
+
+7/07/17 Drop conicals, proteomics 
+
+7/09/17 Screening day, proteomics, measurements 
+
+7/10/17 Measurements 
+
+7/11/17 Drop conicals, proteomics, measurements 
+
+7/12/17 Microbiome sampling 
+
+7/13/17 Quantify larvae
+
+7/14/17 Histology samples and end of experiment
 
 
 

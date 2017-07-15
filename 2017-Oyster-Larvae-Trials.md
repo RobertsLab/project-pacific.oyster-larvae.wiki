@@ -54,13 +54,11 @@ Conicals 6 and 7: Duck room water (control)
 
 7/09/17 Screening day, proteomics, measurements 
 
-7/10/17 Measurements 
-
 7/11/17 Drop conicals, proteomics, measurements 
 
 7/12/17 Microbiome sampling 
 
-7/13/17 Quantify larvae, proteomics
+7/13/17 Quantify larvae, proteomics, measurements
 
 7/14/17 Histology samples and end of experiment
 

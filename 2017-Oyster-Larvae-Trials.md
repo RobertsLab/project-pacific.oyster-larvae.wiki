@@ -38,7 +38,7 @@ Conicals 6 and 7: Duck room water (control)
 
 6/30/17 Moved conicals 41 and 42 to 28C.
 
-7/1/17 Microbiome sampling, dropped conicals, proteomic sampling
+7/1/17 Microbiome sampling, dropped conicals, proteomic sampling, put Hobo loggers in
 
 7/02/17 Measurements 
 
@@ -64,6 +64,10 @@ Conicals 6 and 7: Duck room water (control)
 
 7/14/17 Histology samples and end of experiment
 
+Here is temperature data from Hobo loggers starting from 7/1/17.
+
+[Temperature data](https://raw.githubusercontent.com/Ellior2/Ellior2.github.io/master/images/2017oystertemp.JPG)   
+![im](https://raw.githubusercontent.com/Ellior2/Ellior2.github.io/master/images/2017oystertemp.JPG)
 
 
 
